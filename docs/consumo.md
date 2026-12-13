@@ -10,7 +10,7 @@ Cuando un integrante no haya utilizado ningún agente durante una sesión, se in
 | S2 | Víctor | — | — | — | — |
 | S2 | Gabriel | — | — | — | — |
 | S2 | Álvaro | — | — | — | — |
-| S3 | Daniel | | | | |
+| S3 | Daniel | OpenAI Codex | 100 % | 92 % | Redacción y aclaración de la especificación del módulo de nutrición |
 | S3 | Víctor | | | | |
 | S3 | Gabriel | | | | |
 | S3 | Álvaro | | | | |
